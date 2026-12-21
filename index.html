@@ -59,7 +59,7 @@ function stream(){if(!cloud)return;const es=new EventSource(DB.replace(/\/$/,"")
  es.addEventListener("put",h(false));es.addEventListener("patch",h(true));es.onopen=()=>{net="ok";hdrNet()};es.onerror=()=>{net="err";hdrNet()};es.addEventListener("cancel",()=>{net="err";hdrNet()});setInterval(()=>{if(dirty)apply()},3000)}
 const MAIL={url:"https://script.google.com/macros/s/AKfycbyAS6ovAhXNSPUWsDvmDbsI6uk0rui0DKB9oNCnK7JFq3HDuZpnyzJrexJAuFq3CawP/exec",secret:"t-ikigai",from:"uav.ikigai@gmail.com",scope:"related",appUrl:"",
  to:{alperen:"alpnn52@gmail.com",emre:"emrecelik.ec4@gmail.com",nisad:"nisaduman5844@gmail.com",husna:"coskunhusna352@gmail.com",
-     nisan:"nisakorkmazzs@icloud.com",furkan:"fukimuki918@gmail.com",elif:"elifaytekin250@gmail.com",nilay:"nilay.ozdemir25@ogr.atauni.edu.tr",sara:"saraakbulut48@gmail.com",irem:"iremokumush@gmail.com",ebrar:"ebrryldzz06@gmail.com",nuri:"efeberat200613@gmail.com"},/* boş olanlara adresleri öğrenince yaz */
+     nisan:"nisakorkmazzs@icloud.com",furkan:"furkanaldemir705@gmail.com",elif:"elifaytekin250@gmail.com",nilay:"onilay681@gmail.com",sara:"saraakbulut48@gmail.com",irem:"iremokumush@gmail.com",ebrar:"ebrryldzz06@gmail.com",nuri:"efeberat200613@gmail.com"},
  on:{taskNew:1,taskEdit:1,taskDel:1,report:1,approve:1,revise:1}};
 function toast(t){const e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),3500)}
 const fmt=t=>pd(t.date).toLocaleDateString("tr-TR")+" "+t.s+"–"+t.e,names=a=>a.map(x=>mem(x).n).join(", ");
